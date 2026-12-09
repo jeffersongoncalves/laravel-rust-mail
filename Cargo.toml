@@ -1,0 +1,29 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-mail"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Email logging, database templates and delivery tracking for Laravel for Rust: logs, translatable templates with versions, suppressions, SES/SendGrid/Postmark/Mailgun/Resend webhooks, open/click pixel, campaigns, stats, previews and commands"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-mail"
+keywords = ["laravel", "email", "mail", "tracking", "webhooks"]
+
+[lib]
+name = "laravel_rust_mail"
+
+[dependencies]
+base64 = "0.23"
+css-inline = { version = "0.27", default-features = false }
+hex = "0.4"
+jeffersongoncalves-laravel-rust-webhook-signatures = "0.2"
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+regex = "1"
+ring = "0.17"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+url = "2"
+x509-cert = { version = "0.3", features = ["pem"] }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
