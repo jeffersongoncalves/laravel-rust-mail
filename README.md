@@ -2,6 +2,10 @@
 
 # Laravel Rust Mail
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-mail?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-mail/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mail/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-mail/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-mail?style=flat-square)](LICENSE.md)
+
 Email logging, database templates and delivery tracking for [Laravel for Rust](https://laravel.com/rust). Every email sent through the package is logged (`mail_logs`), checked against a suppression list and, when enabled, gets an open pixel and tracked links. Translatable templates with automatic versions render into a mailable, with a layout, CSS inlining and `List-Unsubscribe` headers. SES (SNS), SendGrid, Postmark, Mailgun and Resend webhooks record delivery, bounce, complaint, open, click and deferral events, move the log's status, dispatch events and suppress hard bounces and complaints. On top: statistics, per-campaign reports by mail tag, signed previews, resend/retry and seven commands.
 
 Rust port of [jeffersongoncalves/laravel-mail](https://github.com/jeffersongoncalves/laravel-mail).
