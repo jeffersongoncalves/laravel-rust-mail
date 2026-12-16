@@ -16,7 +16,7 @@ base64 = "0.23"
 css-inline = { version = "0.27", default-features = false }
 hex = "0.4"
 jeffersongoncalves-laravel-rust-webhook-signatures = "0.2"
-laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust = { version = "0.3.0", default-features = false, features = ["database"] }
 regex = "1"
 ring = "0.17"
 serde = { version = "1", features = ["derive"] }
@@ -25,5 +25,5 @@ url = "2"
 x509-cert = { version = "0.3", features = ["pem"] }
 
 [dev-dependencies]
-laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.3.0", default-features = false, features = ["database-sqlite"] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
