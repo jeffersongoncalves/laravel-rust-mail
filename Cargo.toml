@@ -13,7 +13,7 @@ name = "laravel_rust_mail"
 
 [dependencies]
 base64 = "0.23"
-css-inline = { version = "0.27", default-features = false }
+css-inline = { version = "0.28", default-features = false }
 hex = "0.4"
 jeffersongoncalves-laravel-rust-webhook-signatures = "0.2"
 laravel-rust = { version = "0.3.0", default-features = false, features = ["database"] }
