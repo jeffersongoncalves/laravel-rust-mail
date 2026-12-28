@@ -75,8 +75,9 @@ pub fn escape(text: &str) -> String {
 ///
 /// When the CSS can't be parsed.
 pub fn inline_css(html: &str) -> laravel::Result<String> {
-    css_inline::CSSInliner::options()
-        .load_remote_stylesheets(false)
+    css_inline::CssInliner::options()
+        // never fetch <link> stylesheets: template HTML may point anywhere
+        .link_tags(css_inline::TagHandling::Keep)
         .build()
         .inline(html)
         .map_err(|e| laravel::Error::msg(format!("couldn't inline the CSS: {e}")))
